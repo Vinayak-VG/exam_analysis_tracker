@@ -1,0 +1,238 @@
+{
+ "title": "Federalism, States & Government Bodies",
+ "subject": "Polity",
+ "topics": {
+  "Statutory & executive bodies": [1, 4, 16, 18, 20, 25, 26, 27, 30, 35, 39, 41],
+  "Union & its territory": [2, 23, 47, 49],
+  "Centre–State relations": [3, 5, 6, 7, 8, 9, 10, 12, 13, 14, 17, 21, 22, 29, 31, 36, 37, 38, 43, 48, 50],
+  "Features & sources": [11],
+  "Special provisions for States": [15, 19, 24, 28, 34, 45, 46],
+  "Constitutional bodies": [32, 33, 40, 42, 44]
+ },
+ "takeaways": {
+  "2": "**Goa** (1962) and **Mizoram** (1972) were Union Territories before they became States. **Nagaland** was carved out of Assam, and **Sikkim** was an Associate State.",
+  "4": "The **CBI** is **not statutory**. It came from a government resolution, draws its powers from the DSPE Act, and sits under **DoPT (Personnel)**, not Home.",
+  "7": "**Article 252** law (two or more States ask) can be changed **only by Parliament**. The **Water** Act used 252. The **Air** Act used **253** (Stockholm Conference).",
+  "12": "'Advisory' does not mean 'meaningless'. A 75% vote still carries strong political weight, so Statement III neither cancels II nor contradicts cooperative federalism.",
+  "13": "**Article 258(1):** the **President** hands Union functions to a State with the **consent of that State's Government**. The Article does not mention the Union Cabinet's consent, and the Governor has no such power.",
+  "14": "**Article 246A:** both Parliament and States tax intra-State supply (CGST + SGST). **Inter-State supply and imports** belong to Parliament alone.",
+  "15": "Article 370 was made inoperative by **Presidential orders under Article 370** itself, not by a constitutional amendment under Article 368.",
+  "16": "Statutory here: **National Tribunals Commission, NGT, NCW**. The **Pay Commission and Law Commission** are set up by executive order.",
+  "17": "Only **Banking** and **Post & Telegraph** are Union subjects. Agriculture, public order and public health are **State**. Marriage and divorce is **Concurrent**.",
+  "18": "The First ARC was set up on **5 January 1966 under Shastri**, days before his death. It suggested the Inter-State Council and a separate Department of Personnel.",
+  "20": "Lokpal covers the PM, **except** international relations, security, public order, atomic energy and space. Its removal process is **not the same** as a Supreme Court judge's.",
+  "21": "NEC members are **Governors, Chief Ministers and three nominees** of the President. The Home Minister is ex-officio chair but is not listed as a member in the Act.",
+  "24": "**Article 371G:** Mizoram's Assembly has at least **40** members. The general minimum for a State is 60 (Article 170).",
+  "26": "All four were right. NHRC can only **seek a report** on armed forces, but it **can still recommend interim compensation**.",
+  "27": "**FSSAI** = Food Safety and Standards Act **2006**, under the **Health** Ministry. 'Food' in the name points you to the wrong ministry.",
+  "28": "Part XXI covers six north-eastern States. **Meghalaya and Tripura** are left out. 'All eight' was the warning sign.",
+  "29": "**Punchhi Commission (2007):** fixed five-year term for Governors, dropping 'pleasure of the President', '**localised emergency**' for troubled areas, and a **six-month** limit on reserved Bills.",
+  "30": "**State Human Rights Commission** is the odd one: the Governor appoints, but only the **President removes**. State Information Commissioners are both appointed and removed by the Governor.",
+  "34": "**Article 371H (Arunachal):** the Governor consults the ministers, then uses **individual judgment** on law and order. The President can end this responsibility.",
+  "35": "**Tea Board:** statutory (Tea Act, 1953), under **Commerce**, head office in **Kolkata**.",
+  "36": "**Sarkaria (1983):** consult the CM on the Governor, set up the Inter-State Council, keep residuary **taxation** with Parliament. 70% got this.",
+  "38": "The Southern Zonal Council sits at **Chennai**, not Bengaluru. Northern: New Delhi. Central: Prayagraj. Eastern: Kolkata.",
+  "40": "**Article 280:** chairman plus **four** members, and **Parliament** sets their qualifications (1951 Act). The President only appoints them.",
+  "41": "The CVC selection panel is the **PM, Home Minister and Leader of Opposition** in the Lok Sabha, or the leader of the largest opposition group if there is no LoP.",
+  "42": "The NCBC has **no role** in deciding the Central List. The President notifies it, and only **Parliament by law** can add or remove a class (342A).",
+  "43": "The **Union List is the longest**, and the Concurrent List the shortest. **Article 248** expressly gives residuary powers to Parliament.",
+  "46": "**Article 371E** names **Andhra Pradesh only**. It was never extended to Telangana after the 2014 split.",
+  "47": "The **Fazl Ali Commission** recommended ending the **Part A/B/C/D** classification. It proposed **16 States and 3** centrally run territories, but **14 States and 6 UTs** were created in 1956."
+ },
+ "fix": {
+  "2": {
+   "exp_table": [
+    [
+     "State",
+     "Became UT",
+     "Became State",
+     "Key point"
+    ],
+    [
+     "Himachal Pradesh",
+     "1956",
+     "1971",
+     "Became a UT after reorganisation of states"
+    ],
+    [
+     "Manipur",
+     "1956",
+     "1972",
+     ""
+    ],
+    [
+     "Tripura",
+     "1956",
+     "1972",
+     ""
+    ],
+    [
+     "Mizoram",
+     "1972",
+     "1987",
+     ""
+    ],
+    [
+     "Arunachal Pradesh",
+     "1972",
+     "1987",
+     ""
+    ],
+    [
+     "Goa",
+     "1962",
+     "1987",
+     "Became a UT with Daman and Diu after liberation from Portuguese rule"
+    ]
+   ]
+  }
+ },
+ "sources": {
+  "2": [
+   "India acquired Goa, Daman, and Diu from the Portuguese through police action (Operation Vijay) in 1961. They were constituted as a Union Territory by the 12th Constitutional Amendment Act, 1962.",
+   "Originally administered as the autonomous Mizo district within the state of Assam, it was elevated to the status of a Union Territory in 1972 under the North-Eastern Areas (Reorganisation) Act, 1971.",
+   "Nagaland attained statehood in 1963 under the State of Nagaland Act, 1962 by carving the Naga Hills and Tuensang area out of the state of Assam.",
+   "It never held the status of a Union Territory.",
+   "The 35th Amendment Act of 1974 made it an 'Associate State', and the 36th Amendment Act of 1975 made Sikkim a full-fledged State of the Indian Union."
+  ],
+  "4": [
+   "However, the CBI is not a statutory body.",
+   "It derives its legal basis from a Government resolution and exercises investigative powers under the Delhi Special Police Establishment Act, 1946.",
+   "Central Bureau of Investigation (CBI): The Central Bureau of Investigation (CBI) functions under the Department of Personnel and Training (DoPT), Ministry of Personnel, Public Grievances and Pensions."
+  ],
+  "7": [
+   "A law enacted by Parliament under Article 252 cannot be amended or repealed by the Legislature of an individual State to which it applies.",
+   "The Water (Prevention and Control of Pollution) Act, 1974 was enacted when 12 states passed resolutions requesting Parliament to legislate on water pollution. It was passed by Parliament under Article 252 of the Indian Constitution.",
+   "The Air (Prevention and Control of Pollution) Act, 1981 was enacted under Article 253 of the Constitution (legislation for giving effect to international agreements) to implement the decisions taken at the United Nations Conference on Human Environment held at Stockholm in June, 1972, in which India participated."
+  ],
+  "12": [
+   "A recommendation backed by a three-fourths weighted majority carries strong political legitimacy, and legislatures usually follow it in practice.",
+   "Thus, Statement III does not make Statement II redundant.",
+   "The recommendation being advisory does not undermine cooperative federalism embodied under the GST council."
+  ],
+  "13": [
+   "Option b is the correct: Under Article 258(1) of the Constitution of India, the President may, with the consent of the Government of a State, entrust to that Government or its officers functions in relation to any matter within the executive power of the Union.",
+   "The President, with the consent of the Union Cabinet : The Constitution does not mention the prior consent of the Union Cabinet for entrusting Union executive functions to a State Government under Article 258(1).",
+   "The Governor of that State, with the consent of the Union Government: The Governor cannot entrust Union executive functions to a State Government or its officers."
+  ],
+  "14": [
+   "For supplies taking place within a State (intra-State trade or commerce), both the Union and the concerned State Legislature can make laws on GST.",
+   "Under Article 246A(2), Parliament has exclusive power to make laws with respect to GST where the supply of goods, or of services, or both, takes place in the course of inter-State trade or commerce.",
+   "Under the integrated GST framework, the supply of goods or services imported into the territory of India is constitutionally deemed to be a supply of goods or services in the course of inter-State trade or commerce."
+  ],
+  "15": [
+   "Final Declaration under Article 370(3): Acting on the recommendation of the Parliament, the President issued a subsequent declaration (C.O. 273) on August 6, 2019, under Article 370(3).",
+   "Thus, the constitutional mechanism through which Article 370 was rendered inoperative was Presidential Orders/declarations issued under Article 370, rather than a constitutional amendment under Article 368."
+  ],
+  "16": [
+   "The National Tribunals Commission (NTC) is an independent statutory body in India established under the Tribunals Reforms Act, 2026.",
+   "The National Green Tribunal (NGT) is a statutory body established under the National Green Tribunal Act, 2010.",
+   "The National Commission for Women (NCW) is a statutory body established under the National Commission for Women Act, 1990.",
+   "Pay Commissions are constituted by the Government of India through an executive resolution/order to examine matters relating to the pay structure, allowances and other service conditions of specified categories of government employees.",
+   "The Law Commission of India is a non-statutory body.",
+   "It is constituted by the Government of India through a notification, generally with a specified tenure and terms of reference."
+  ],
+  "17": [
+   "Banking — (Union List): Banking falls under Entry 45 of List I (Union List), making it an exclusive domain for parliamentary legislation.",
+   "Post and Telegraph — (Union List): Posts and telegraphs, telephones, wireless, broadcasting, and other like forms of communication fall under Entry 31 of List I (Union List).",
+   "Agriculture — (State List): Agriculture (including agricultural education and research, protection against pests, and prevention of plant diseases) falls under Entry 14 of List II (State List).",
+   "Public order — (State List): Public order (excluding the use of any naval, military, or air force or any other armed force of the Union in aid of civil power) falls under Entry 1 of List II (State List).",
+   "Public health and sanitation — (State List): Public health and sanitation, hospitals, and dispensaries fall under Entry 6 of List II (State List).",
+   "Marriage and divorce — (Concurrent List): Marriage and divorce, infants and minors, adoption, wills, intestacy, and succession fall under Entry 5 of List III (Concurrent List)."
+  ],
+  "18": [
+   "The First Administrative Reforms Commission (ARC) was constituted on January 5, 1966, during the tenure of Prime Minister Lal Bahadur Shastri.",
+   "Prime Minister Shastri passed away in Tashkent on January 11, 1966, after which Indira Gandhi became the Prime Minister of India on January 24, 1966.",
+   "It formally recommended the establishment of an Inter-State Council under Article 263 of the Constitution to discuss national policy issues and resolve disputes between the Union and the States.",
+   "The ARC suggested setting up a separate Department of Personnel, to be directly under the control of the Prime Minister."
+  ],
+  "20": [
+   "Although the Lokpal has jurisdiction over the Prime Minister, this jurisdiction is subject to specific exclusions. Lokpal cannot inquire into any corruption charge against the Prime Minister : 1) if the allegations are related to international relations, external and internal security, public order, atomic energy and space,",
+   "The Chairperson and Members of the Lokpal are not removed in the exact same manner and on the same grounds as a Judge of the Supreme Court."
+  ],
+  "21": [
+   "The Council now has as its members the Governors of the States",
+   "The Chief Ministers of the said States",
+   "Three Members nominated by the President",
+   "The Home Minister is the ex-Offico Chairman of the council, but he does not form the part of council as a member under section 3 as mentioned in the Act."
+  ],
+  "24": [
+   "In the case of Mizoram, Article 371G(b) provides that the Legislative Assembly of the State shall consist of not less than 40 members.",
+   "Under Article 170(1), the Legislative Assembly of a State shall consist of not more than 500 and not less than 60 members."
+  ],
+  "26": [
+   "Under Section 19 of the Act, the NHRC cannot directly inquire into complaints against any of these Armed Forces of the Union (including the BSF); instead, it may only seek a report from the Central Government and make recommendations thereon.",
+   "As per the Ministry of Home Affairs the Commission could recommend payment of interim compensation for violation of human rights even in cases where violations have occurred at the hands of armed forces."
+  ],
+  "27": [
+   "The FSSAI was not established under the Prevention of Food Adulteration Act, 1954. It was established under the Food Safety and Standards Act, 2006, which consolidates various acts and orders that had hitherto handled food-related issues across various Ministries and Departments.",
+   "It functions under the administrative control of the Ministry of Health and Family Welfare, Government of India."
+  ],
+  "28": [
+   "Part XXI contains special provisions for Arunachal Pradesh, Assam, Manipur, Mizoram, Nagaland and Sikkim.",
+   "It does not contain special provisions for Meghalaya and Tripura."
+  ],
+  "29": [
+   "The Commission recommended that Governors should be given a fixed tenure of five years and their removal should not be at the sweet will of the Government at the Centre.",
+   "The phrase \"during the pleasure of the President\" may be deleted from Article 156 of the Constitution.",
+   "Thus, the Commission suggested implementing a “Localized Emergency” for troubled areas rather than imposing a blanket emergency under Article 356 across the entire state.",
+   "It stated that the time limit of six months, which is already prescribed in the Constitution for the State Legislature to act on the President’s message regarding a returned Bill, should also be the maximum time limit for the President to either assent to or withhold assent from a reserved Bill."
+  ],
+  "30": [
+   "The Chairperson and Members of the State Human Rights Commission are appointed by the Governor on the recommendation of a committee headed by the Chief Minister — comprising the Speaker, State Home Minister and Leader of Opposition in the Legislative Assembly (plus the Chairman of the Legislative Council and Leader of Opposition in the Council, where a Legislative Council exists).",
+   "However, they can be removed only by the President, following the same process as for NHRC members.",
+   "However, under Section 17(1), removal is by order of the Governor (and not by the President) on the ground of proved misbehaviour or incapacity, after the Supreme Court, on a reference made by the Governor, has on inquiry reported that removal is warranted. Appointment and removal both rest with the Governor (and not the President)."
+  ],
+  "34": [
+   "As per Article 371H of the Indian Constitution, while discharging this special responsibility with respect to law and order, the Governor shall, after consulting the Council of Ministers, exercise his/her individual judgment regarding the action to be taken.",
+   "A proviso to Article 371H states that if the President (upon receiving a report from the Governor or otherwise) is satisfied that it is no longer necessary for the Governor to have special responsibility with respect to law and order in the State of Arunachal Pradesh, the President may by order direct that the Governor shall cease to have such responsibility with effect from such date as may be specified in the order."
+  ],
+  "35": [
+   "The present Tea Board set up under section 4 of the Tea Act 1953 was constituted on 1st April 1954.",
+   "Tea Board of India functions as a statutory body of the Central Government under the Ministry of Commerce.",
+   "Tea Board of India’s Head Office is situated in Kolkata."
+  ],
+  "36": [
+   "The State Chief Minister must be consulted before the appointment of a Governor to ensure cooperative functioning and political detachment.",
+   "Establishment of an Inter-State Council under Article 263 of the Constitution of India.",
+   "The residuary powers of taxation should remain with Parliament to avoid potential conflicts and inconsistencies across states."
+  ],
+  "38": [
+   "Pair d is not correctly matched: The Southern Zonal Council has its headquarters at Chennai, not Bengaluru.",
+   "Northern Zonal Council -New Delhi: The Northern Zonal Council has its headquarters at New Delhi.",
+   "Central Zonal Council -Prayagraj: The Central Zonal Council has its headquarters at Prayagraj.",
+   "Eastern Zonal Council -Kolkata: The Eastern Zonal Council has its headquarters at Kolkata."
+  ],
+  "40": [
+   "Article 280(1) of the Constitution of India specifies that the Finance Commission shall consist of a Chairman and four other members, and these members are appointed by the President.",
+   "Thus, under Article 280(2), Indian Parliament by law —and not the President—is empowered to determine the qualifications required for appointment as members of the Commission and the manner in which they shall be selected."
+  ],
+  "41": [
+   "This committee consists of:",
+   "The Prime Minister (as the Chairperson)",
+   "The Minister of Home Affairs (as a Member)",
+   "The Leader of the Opposition in the House of the People/ Lok Sabha (as a Member)",
+   "The Act explicitly states that when no such Leader of the Opposition is recognized in the Lok Sabha, the Leader of the single largest group in opposition in the Lok Sabha shall be deemed to be the Leader of the Opposition for the purposes of this committee."
+  ],
+  "42": [
+   "As per Article 342A(1) of the Constitution of India, the President may with respect to any State or Union territory, and where it is a State, after consultation with the Governor thereof, by public notification, specify [the socially and educationally backward classes in the Central List which shall for the purposes of the Central Government] be deemed to be socially and educationally backward classes in relation to that State or Union territory, as the case may be.",
+   "As per Article 342A(2) Parliament may by law include in or exclude from the Central List of socially and educationally backward classes specified in a notification issued under clause (1) any socially and educationally backward class.",
+   "Thus, the National Commission for Backward Classes (NCBC) has no role in determining the Central list of socially and educationally backward classes."
+  ],
+  "43": [
+   "Later amendments added and omitted some entries, but the Union List is still the longest and the Concurrent List has the fewest subjects of the three.",
+   "The Union List has the largest number of subjects.",
+   "Article 248(1) provides that, subject to Article 246A, \"Parliament has exclusive power to make any law with respect to any matter not enumerated in the Concurrent List or State List.\" Under Article 248(2), this includes the power to impose a tax not mentioned in either list."
+  ],
+  "46": [
+   "Why Andhra Pradesh only: The article names only Andhra Pradesh.",
+   "Telangana was carved out of Andhra Pradesh in 2014, but no constitutional amendment extended Article 371E to it.",
+   "Telangana therefore has no such specific provision."
+  ],
+  "47": [
+   "The Commission recommended the complete abolition of the four-fold classification of states (Part A, Part B, Part C, and Part D states) that was provided in the original Constitution.",
+   "The Commission recommended the creation of 16 states and 3 centrally administered territories.",
+   "By the States Reorganisation Act (1956) and the 7th Constitutional Amendment Act (1956), the original four-fold classification was abolished, and 14 states and 6 union territories were actually created on November 1, 1956."
+  ]
+ }
+}

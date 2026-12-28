@@ -1,0 +1,180 @@
+{
+ "title": "Judiciary: Courts, Tribunals & Judicial Review",
+ "subject": "Polity",
+ "topics": {
+  "Lower courts & legal aid": [1, 5, 9, 11, 14, 15, 21, 26, 27, 28, 35, 43, 48, 49],
+  "Judicial concepts & cases": [2, 12, 25, 31, 33, 36, 39, 40, 41, 45],
+  "Supreme Court": [3, 4, 10, 17, 19, 22, 23, 24, 38, 42, 47],
+  "High Courts": [6, 7, 8, 13, 18, 20, 32, 34, 50],
+  "Tribunals & quasi-judicial": [16, 29, 30, 37, 44, 46]
+ },
+ "takeaways": {
+  "1": "**Parole is never a right**, even with a sufficient case. Prisons are a **State subject**, so each State has its own parole rules.",
+  "2": "Three out of four people fell for this one too. Non-interference, fearless judges and financial freedom all describe **independence of the judiciary**. Separation of powers is about *who does which job*.",
+  "3": "Read 'seven' carefully. The original strength was the **CJI plus seven = eight**. The booklet gives the current strength as **38** including the CJI.",
+  "4": "**Ad hoc judge (127):** the **CJI** requests, with the President's consent. **Acting CJI (126):** the **President** appoints. Check who acts and who only consents.",
+  "6": "**Madras 1862, Allahabad 1866, Karnataka 1884, Patna 1916.** Bombay and Calcutta were also set up in 1862.",
+  "7": "A High Court judge **resigns to the President**, not the Governor. The Governor is only consulted when judges are appointed.",
+  "8": "UTs and their High Courts: Andaman → **Calcutta**, Dadra & Daman → **Bombay**, Lakshadweep → **Kerala**, Puducherry → **Madras**.",
+  "9": "Gram Nyayalayas hear **both civil and criminal** cases and follow natural justice. **Uttar Pradesh** has the most in operation.",
+  "11": "**Not all** senior citizens qualify. Income limits apply to them, and OBC is not a category by itself. The word 'All' was the clue.",
+  "12": "All three describe one system. India has no separate State courts, one pyramid, and higher courts control lower ones. Nearly half of all candidates also dropped Statement 1.",
+  "13": "High Court strength is set by the **President (Article 216)**. Supreme Court strength is set by **Parliament** by law.",
+  "17": "MP and MLA election disputes start in the **High Court**. The Supreme Court alone hears **Presidential** election disputes and **Article 131** federal disputes.",
+  "18": "It is the reverse. High Court **salaries** come from the **State's** Consolidated Fund and **pensions** from **India's**.",
+  "25": "**PUCL v. Union of India:** voters have a right to know about candidates, so it is about the **Right to Information** under 19(1)(a).",
+  "29": "Tribunals came with the **42nd** Amendment, not the 44th. **323A** (service matters) is for Parliament only, but **323B** lets State legislatures act too.",
+  "31": "**ADM Jabalpur (1976)** is the Habeas Corpus case. By 4–1, the Court ruled that citizens could not seek habeas corpus during the Emergency.",
+  "33": "The words '**Judicial Review**' appear **nowhere** in the Constitution. Article 13 only implies it. Be careful with 'explicitly mentioned'.",
+  "34": "A High Court judge takes the oath before the **Governor**. After retirement, they can still practise in the **Supreme Court and other High Courts**.",
+  "37": "**Swaran Singh Committee → 42nd Amendment, 1976 → Part XIV-A.** It holds just two Articles, 323A and 323B.",
+  "38": "Article 143: on **public importance** the Court **may** decline; on **pre-Constitution treaties** it **must** answer. Five-judge bench, opinion in **open court**.",
+  "40": "An amicus curiae can assist in **civil and criminal** cases and in **any court**. Both 'only' statements were traps.",
+  "42": "**Article 226 is wider** because it covers ordinary legal rights as well. The Supreme Court can issue habeas corpus against private persons too, so statement 2 fails.",
+  "43": "**Article 236:** 'district judge' covers city civil court, sessions and **small cause court chief judges**. A **Judicial Magistrate First Class** is well below that rank.",
+  "44": "The NGT follows natural justice, not the CPC. The chair can be a Supreme Court judge **or a High Court Chief Justice**, and appeals go to the **Supreme Court in 90 days**.",
+  "46": "Tribunals are **not bound by the CPC**; they follow **natural justice**. The Act also leaves out Supreme Court staff and Parliament's secretarial staff.",
+  "50": "India has **25** High Courts. **Three** serve more than one State: Bombay, Gauhati, and Punjab & Haryana."
+ },
+ "figures": {
+  "12": {
+   "page": 23,
+   "box": [
+    0.17,
+    0.075,
+    0.92,
+    0.62
+   ],
+   "alt": "Structure of the Indian judiciary from the Supreme Court down to subordinate courts"
+  }
+ },
+ "sources": {
+  "1": [
+   "Parole cannot be claimed as a matter of right.",
+   "Parole may be denied to a prisoner even when he makes out sufficient cause for release on parole.",
+   "State governments have their own Prisoner Release on Parole Rules.",
+   "‘Prisons’ is a State subject under the State List of the Seventh Schedule of the Constitution."
+  ],
+  "2": [
+   "Option 1 is associated with Statements I, II and III: The independence of the judiciary requires that the executive and legislature should not obstruct the judiciary in discharging its constitutional functions or prevent it from delivering justice independently.",
+   "Judicial independence also requires that judges should be able to perform their functions without fear or favour and that other organs should not interfere with judicial decisions.",
+   "Thus Statement III reflects Financial Autonomy necessary for judicial independence.",
+   "Option 2 is not associated with Statements I, II and III: Separation of Powers means dividing responsibilities of government among three distinct branches so no single branch holds total control."
+  ],
+  "3": [
+   "Therefore, the original sanctioned strength was 8 judges in total (1 CJI + 7 judges), not seven judges including the CJI.",
+   "As of December 2026, the Supreme Court of India has a sanctioned strength of 38 judges (1 Chief Justice of India + 37 other judges), fixed by Parliament."
+  ],
+  "4": [
+   "So, it is the Chief Justice of India who appoints an ad hoc judge with previous consent of the President and after consultation with the Chief Justice of the High Court concerned.",
+   "Under Article 126 of the Indian Constitution, when the office of the Chief Justice of India falls vacant, or when the CJI is by reason of absence or otherwise, unable to perform the duties of the office, the President of India appoints one of the other judges of the Supreme Court to act as the Chief Justice."
+  ],
+  "6": [
+   "Option 1: The Madras High Court was established in 1862, making it the earliest among the four High Courts.",
+   "It is one of the three High Courts established in 1862, along with the Bombay and Calcutta High Courts.",
+   "Option 2: The Allahabad High Court was established in 1866, four years after the Madras High Court.",
+   "Option 4: The Karnataka High Court was established in 1884.",
+   "Option 3: The Patna High Court was established in 1916, making it the latest among the four High Courts listed."
+  ],
+  "7": [
+   "Under Article 217(1) of the Constitution of India, the President of India appoints the Chief Justice of a High Court after consultation with the Chief Justice of India and the Governor of the State concerned.",
+   "Under Article 217(1)(a), a High Court Judge may resign by writing addressed to the President of India, and not to the Governor of the State."
+  ],
+  "8": [
+   "The Union Territory of Andaman and Nicobar Islands falls under the jurisdiction of the Calcutta High Court, and not the Madras High Court.",
+   "Union Territory of Dadra and Nagar Haveli and Daman & Diu fall under the jurisdiction of the Bombay High Court, and not the Gujarat High Court.",
+   "Union territory of Lakshadweep falls under the jurisdiction of the Kerala High Court.",
+   "Union territory of Puducherry falls under the jurisdiction of the Madras High Court, and not the Andhra Pradesh High Court."
+  ],
+  "9": [
+   "The Gram Nyayalayas Act provides that a Gram Nyayalaya shall be guided by the principles of natural justice, subject to any rules made by the High Court.",
+   "Gram Nyayalayas exercise both civil and criminal jurisdiction, as expressly provided under Section 11 of the Act.",
+   "Uttar Pradesh has the highest number of Operational Gram Nyayalayas at 111, followed by Madhya Pradesh with 89 and Rajasthan has only 45."
+  ],
+  "11": [
+   "Thus, Senior citizens’ eligibility for free legal aid depends on the Rules framed by the respective State Governments in this regard.",
+   "The Income Ceiling Limit prescribed for availing free legal services in is: General –Rs. 1,00,000, Senior citizen- Rs. 2,00,000, (which can vary from State to State) Transgender – Rs. 2,00,000.",
+   "Free legal aid is available to a member of a Scheduled Caste or Scheduled Tribe, not OBC."
+  ],
+  "12": [
+   "India has no separate federal and state court systems. A single hierarchy of courts enforces both central and state laws uniformly across the country.",
+   "Under the Constitution of India, the Indian judiciary has a hierarchical structure, with the Supreme Court at the apex (Article 124), High Courts below it (Article 214), and district and subordinate courts at the lower levels.",
+   "The administrative and judicial control exercised by higher courts over subordinate courts demonstrates their integration into a single judicial hierarchy."
+  ],
+  "13": [
+   "Article 216 of the Constitution of India provides that “Every High Court shall consist of a Chief Justice and such other Judges as the President of India may from time to time deem it necessary to appoint”.",
+   "The Parliament by law: Parliament by ordinary law determines the strength of the Supreme Court, not the High Courts."
+  ],
+  "17": [
+   "The High Court has exclusive original jurisdiction to adjudicate disputes relating to the election of Members of Parliament and State Legislatures.",
+   "An election petition calling in question an election to the office of the President may be presented by any candidate at such election or by any twenty or more electors joined together as petitioners. The authority having jurisdiction to try an election petition is the Supreme Court of India.",
+   "According to Article 131 of Indian Constitution, a dispute between two or more States falls strictly within the exclusive original jurisdiction of the Supreme Court, provided the dispute involves a question (of law or fact) on which the existence or extent of a legal right depends."
+  ],
+  "18": [
+   "Under Article 202(3)(d) of Indian Constitution, expenditure relating to the salaries and allowances of Judges of a High Court is charged upon the Consolidated Fund of the State.",
+   "Under Article 112(3)(d)(iii), the pensions payable to or in respect of Judges of a High Court are charged upon the Consolidated Fund of India."
+  ],
+  "25": [
+   "The Court held that the Right to Information is an essential part of this freedom.",
+   "In Peoples’ Union for Civil Liberties (PUCL) v. Union of India (2004), the Supreme Court held that Indian voters have a right under Article 19(1)(a) of the Indian Constitution to obtain information about political candidates."
+  ],
+  "29": [
+   "The provisions relating to tribunals were not part of the original Constitution. They were incorporated by the 42nd Constitutional Amendment Act, 1976, not the 44th Constitutional Amendment Act, 1978.",
+   "Article 323A deals exclusively with Administrative Tribunals. It empowers the Parliament to establish tribunals for the adjudication of disputes relating to recruitment and conditions of service of persons appointed to public services of the Union or of any State or of any local or other authority within the territory of India.",
+   "Article 323B deals with Tribunals for other matters. It empowers both the Parliament and State Legislatures to establish tribunals for the adjudication of disputes relating to specific matters such as taxation, foreign exchange, industrial and labour disputes, land reforms, rent, and elections to Parliament and state legislatures."
+  ],
+  "31": [
+   "The case of Additional District Magistrate, Jabalpur v. Shivakant Shukla (1976), also known as the “Habeas Corpus case,” dealt with the right to habeas corpus during the Emergency of 1975 in India.",
+   "In this case, the Supreme Court in a 4-1 majority decision controversially ruled that during the Emergency, citizens could not seek habeas corpus relief to challenge their detention, as the right to move to court for the enforcement of fundamental rights under Articles 14, 21, and 22 were suspended."
+  ],
+  "33": [
+   "The term “Judicial Review” is not explicitly mentioned in Article 13 or elsewhere in the Constitution.",
+   "However, the power of Judicial Review is implicit in several constitutional provisions, particularly Article 13, which provides that laws inconsistent with or in derogation of Fundamental Rights shall be void to the extent of such inconsistency."
+  ],
+  "34": [
+   "Thus, under Article 217 of the Constitution of India, High Court judges are appointed by the President, but they subscribe their oath before the Governor of the State, not before the President of India.",
+   "Under Article 220 of the Constitution of India, a permanent High Court judge, after retirement, cannot plead or act in any court or before any authority in India except the Supreme Court and other High Courts.",
+   "Therefore, a retired permanent judge of a High Court can plead in the Supreme Court of India and High Courts other than the one where they served as a permanent judge."
+  ],
+  "37": [
+   "The provisions relating to tribunals were incorporated into the Constitution of India through the 42nd Constitutional Amendment Act, 1976, on the recommendations of the Swaran Singh Committee.",
+   "The 42nd Constitutional Amendment Act, 1976, inserted Part XIV-A into the Constitution of India, dealing with tribunals.",
+   "This part contains two articles: Article 323A (Administrative Tribunals) and Article 323B (Tribunals for other matters)."
+  ],
+  "38": [
+   "However, the Supreme Court is not bound to give its opinion in this category and may decline to answer the reference (for example, the Court declined to give an opinion in the Ismail Faruqui / Ayodhya Reference case).",
+   "In such cases, the Supreme Court is constitutionally bound to give its opinion to the President.",
+   "According to Article 145(3) of the Constitution, any reference made by the President under Article 143 must be heard by a Constitution Bench.",
+   "As per Article 145(4) of the Constitution of India: ‘No judgment shall be delivered by the Supreme Court save in open Court, and no report shall be made under article 143 save in accordance with an opinion also delivered in open Court.” This means that the Constitution of India mandates that the Supreme Court's judgments and its opinions on Presidential references must be pronounced in open court."
+  ],
+  "40": [
+   "An Amicus Curiae may assist the court in both criminal and civil matters.",
+   "Subordinate courts may also appoint an Amicus Curiae, depending on the nature of the proceedings and the applicable legal framework."
+  ],
+  "42": [
+   "Thus, the writ jurisdiction of High Courts under Article 226 is wider than the writ jurisdiction of the Supreme Court under Article 32, as it extends beyond the enforcement of Fundamental Rights.",
+   "A writ of habeas corpus can be filed against a private person or individual who is holding another person in illegal, wrongful, or unlawful detention.",
+   "Both the Supreme Court and High Court can issue this writ against a private individual as well."
+  ],
+  "43": [
+   "As per Article 236(a) of the Constitution of India, the term “district judge” includes various judicial positions, such as Judge of a city civil court, additional district judge, joint district judge, assistant district judge, chief judge of a small cause court, chief presidency magistrate, additional chief presidency magistrate, session judge, additional session judge, and assistant session judge.",
+   "A Judicial Magistrate First Class sits at the second-lowest level of the criminal court structure and is subordinate to the Chief Judicial Magistrate and under the general control of the Sessions Judge."
+  ],
+  "44": [
+   "The NGT is guided by the principles of natural justice and is not bound by the procedure laid down under the Code of Civil Procedure, 1908.",
+   "Under the National Green Tribunal Act, 2010, a person is eligible for appointment as the Chairperson of the NGT, if they are or have been a Judge of the Supreme Court of India or the Chief Justice of a High Court.",
+   "Section 22 of the NGT Act clearly states that any person aggrieved by an award, decision, or order of the Tribunal can file an appeal to the Supreme Court of India within 90 days from the date the decision is communicated to them."
+  ],
+  "46": [
+   "Under Section 22(1) of the Administrative Tribunals Act, 1985, a Tribunal shall not be bound by the procedure laid down in the Code of Civil Procedure, 1908.",
+   "Instead, the Act explicitly states that the Tribunals shall be guided by the principles of natural justice and have the power to regulate their own procedure.",
+   "Hence, officers and servants of the Supreme Court and persons appointed to the secretarial staff of either House of Parliament are excluded from the applicability of the Act."
+  ],
+  "50": [
+   "There are 25 High Courts in India, not 24.",
+   "Only three High Courts have jurisdiction over more than one State (excluding Union Territories). These are: Bombay High Court: Maharashtra and Goa (plus the UT of Dadra & Nagar Haveli and Daman & Diu).",
+   "Gauhati High Court: Assam, Nagaland, Mizoram, and Arunachal Pradesh.",
+   "Punjab and Haryana High Court: Punjab and Haryana (plus the UT of Chandigarh)."
+  ]
+ }
+}

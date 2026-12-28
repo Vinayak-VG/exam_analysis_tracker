@@ -1,0 +1,229 @@
+{
+ "title": "Rights, Directive Principles, Duties & Emergency",
+ "subject": "Polity",
+ "topics": {
+  "Fundamental Rights": [1, 2, 3, 9, 11, 12, 13, 23, 26, 28, 33, 39, 41, 43, 47, 48],
+  "Directive Principles": [4, 5, 8, 14, 16, 19, 20, 24, 27, 44, 45, 50],
+  "Fundamental Duties": [6, 17, 22, 25, 32, 35, 37],
+  "Emergency provisions": [7, 10, 18, 29, 34, 36, 38, 42, 46],
+  "Amendments & basic structure": [15, 21, 30, 31, 40, 49]
+ },
+ "takeaways": {
+  "3": "Article **21A** sits under the **Right to Freedom**, not Cultural and Educational Rights. The parents' duty to educate is a **Fundamental Duty, 51A(k)**, so it is not in Part III.",
+  "5": "DPSPs added later: **42nd** environment (48A), **44th** reduce inequalities (38(2)), **86th** early childhood care (45), **97th** co-operative societies (43B).",
+  "7": "Only **'Financial Emergency'** is written in the Constitution. 'National Emergency' and 'President's Rule' are popular names for Articles 352 and 356.",
+  "8": "DPSPs resemble the **Instrument of Instructions** in the **Government of India Act, 1935**. Ambedkar made this comparison himself in the Constituent Assembly.",
+  "9": "Double jeopardy, **Article 20(2)**, covers only a **court or judicial tribunal**. A departmental inquiry is not a prosecution, so a criminal trial can still follow.",
+  "10": "Under Article 360, **State Money Bills can be reserved** for the President, and salaries can be cut, **including those of judges**. Extending the Lok Sabha belongs to Article 352.",
+  "11": "Article **300A** says '**no person**', so the right to property is a legal right for everyone and not just citizens. The 44th Amendment removed it from Fundamental Rights.",
+  "13": "All four were textbook definitions. Before the law = **negative** (no privilege). Equal protection = **positive** (treat equals alike). Procedure established by law = validly made. Due process = also fair and just.",
+  "14": "Not every instruction to the State is a DPSP. Mother-tongue teaching is **350A** (Part XVII) and SC/ST claims to posts is **335** (Part XVI). Both are outside Part IV.",
+  "16": "The '**bedrock of balance**' line between Parts III and IV comes from **Minerva Mills (1980)**. Golaknath put Fundamental Rights above amendment.",
+  "17": "Courts **may use** Fundamental Duties to judge whether a law is reasonable (AIIMS Students' Union case). But the Duties place **no restrictions** on the executive or the legislature.",
+  "22": "The Swaran Singh Committee proposed **8 duties**, a duty to **pay taxes**, and **penalties** for breach. The 42nd Amendment added 10 and dropped the taxes and penalties.",
+  "24": "The **Munshi–Iyengar formula** is about the **official language**, not the UCC. Goa's common civil code comes from Portuguese rule. The first State to pass its own UCC was **Uttarakhand, 2024**.",
+  "26": "Martial law is mentioned in **Article 34** but **never defined**. Only **Parliament** can legislate on it, not the States.",
+  "29": "The President needs the **Cabinet's written decision** (44th Amendment), but **can** issue a fresh proclamation on a different ground while one is running.",
+  "30": "**24th Amendment, 1971** says the President '**shall** give assent' to amendment bills. The 42nd did the same for ordinary **ministerial advice**. That is the mix-up.",
+  "33": "**Article 32** goes to the Supreme Court and **Article 226** to the High Court. For Fundamental Rights you can approach **either** directly.",
+  "34": "The Lok Sabha can force the end of a **National** Emergency (352) by resolution. It has **no such power over a Financial Emergency** (360), which runs until the President revokes it.",
+  "35": "Rights and duties are **correlative**: there is no right without a matching duty. 89% got this right, so slow down on short conceptual questions.",
+  "37": "Fundamental Duties = **42nd Amendment, 1976 = Indira Gandhi**. 81% got it, so this was an easy two marks left behind.",
+  "41": "Article 14 protects **any person within the territory of India**, citizen or foreigner. Citizens living abroad are outside it. Look at *where*, not *who*.",
+  "45": "**Article 31C** protects State laws only if they got the **President's assent**. No approval by Parliament is needed.",
+  "46": "Article 356 lasts **3 years at most**. Beyond one year needs a National Emergency in force **and** an **Election Commission** certificate, not the Governor's recommendation.",
+  "48": "Article 16 amendments: **77th** (16(4A)), **81st** (16(4B)), **85th**, **103rd** (16(6)). The 1st and 93rd changed **Article 15**.",
+  "49": "The 42nd brought **All-India Judicial Service** and **Part XIV-A tribunals**. Privy purses ended with the **26th**, and 'Cabinet' entered through the **44th**.",
+  "50": "**Article 38(1)** repeats the Preamble's full trio: **social, economic and political** justice."
+ },
+ "fix": {
+  "9": {
+   "opts": {
+    "b": "B is correct, because dismissal following a departmental inquiry is a punishment for the offence, and a subsequent criminal trial for the same act would amount to a second punishment.",
+    "c": "Neither A nor B is correct as bribery in India is a civil offence and cannot be tried in a criminal court.",
+    "d": "Neither A nor B is correct, because the protection of Article 20 is not available to a government servant under Article 33 of the Constitution of India."
+   },
+   "exp_start": "Article 20 of the Constitution of India gives protection in respect of conviction for offences. It contains three safeguards: against ex post facto criminal laws (Article 20(1)), against double jeopardy (Article 20(2)) and against self-incrimination (Article 20(3))."
+  },
+  "7": {
+   "exp_table": [
+    [
+     "Article",
+     "Constitutional expression",
+     "Commonly used term"
+    ],
+    [
+     "Article 352",
+     "Proclamation of Emergency",
+     "National Emergency"
+    ],
+    [
+     "Article 356",
+     "Provisions in case of failure of constitutional machinery in States",
+     "President’s Rule"
+    ],
+    [
+     "Article 360",
+     "Provisions as to financial emergency",
+     "Financial Emergency"
+    ]
+   ]
+  }
+ },
+ "figures": {
+  "29": {
+   "page": 56,
+   "box": [
+    0.145,
+    0.248,
+    0.915,
+    0.735
+   ],
+   "alt": "Summary of National Emergency under Article 352: grounds, types, approval and revocation"
+  },
+  "40": {
+   "page": 78,
+   "box": [
+    0.14,
+    0.066,
+    0.76,
+    0.256
+   ],
+   "alt": "Three ways to amend the Constitution"
+  }
+ },
+ "sources": {
+  "3": [
+   "The Right to Education under Article 21A in Part III falls under the Right to Freedom (Articles 19–22).",
+   "Article 51A(k) under Part IVA of the Indian Constitution places a Fundamental Duty on every parent or guardian to provide opportunities for education to their child or ward between six and fourteen years of age."
+  ],
+  "5": [
+   "List I (B) matches with List II(1): The 42nd Constitutional Amendment Act of 1976 added four new Directive Principles, including Article 48A.",
+   "List I (D) matches with List II(3): The 44th Constitutional Amendment Act of 1978 added clause (2) to Article 38.",
+   "After the 86th Amendment, this provision was replaced with a directive to provide early childhood care and education for all children until they complete six years of age.",
+   "List I (C) matches with List II(2): The 97th Constitutional Amendment Act of 2011 added a new Directive Principle under Article 43B."
+  ],
+  "7": [
+   "The term “financial emergency” is expressly mentioned in the Constitution under Article 360 of the Constitution of India.",
+   "The expression “National Emergency” is commonly used to describe an emergency proclaimed under Article 352 of the Constitution of India.",
+   "The expression “President’s Rule” is commonly used to describe the situation arising under Article 356 of the Constitution of India."
+  ],
+  "8": [
+   "The Directive Principles of State Policy (DPSPs) in Part IV (Articles 36–51) of the Indian Constitution bear a close resemblance to the ‘Instrument of Instructions’ contained in the Government of India Act, 1935.",
+   "In the Constituent Assembly, Ambedkar noted that the DPSP were like the 'Instrument of Instructions' found in the Government of India Act, 1935."
+  ],
+  "9": [
+   "Article 20(2) provides that no person shall be prosecuted and punished for the same offence more than once.",
+   "This protection applies only to proceedings before a court of law or a judicial tribunal.",
+   "A departmental inquiry and dismissal from service are not \"prosecution and punishment\", so the government servant can still be prosecuted and punished in a criminal court for the same act."
+  ],
+  "10": [
+   "Under Article 360(4)(ii), it may be directed to reserve all Money Bills, or other Bills to which Article 207 applies, for the consideration of the President after they are passed by the State Legislature.",
+   "When the Financial Emergency is proclaimed, Under Article 360(4)(b) the President can issue directives for the reduction of salaries and allowances of all or any class of persons serving in connection with the affairs of the Union, as well as judges of the Supreme Court and High Courts.",
+   "As per Article 83 of the Constitution of India while a Proclamation of Emergency i.e. Emergency proclaimed under Article 352 is in operation, the term of the House of People can be extended by Parliament by law for a period not exceeding one year at a time and not extending in any case beyond a period of six months after the Proclamation has ceased to operate."
+  ],
+  "11": [
+   "Article 300-A provides that no person shall be deprived of his property save by authority of law.",
+   "The Right to Property is a legal right available to any person.",
+   "The Constitution (Forty-fourth Amendment) Act, 1978 deleted the right to property from the Fundamental Rights."
+  ],
+  "13": [
+   "Equality before law is a negative concept because it implies the absence of special privileges in favour of any individual.",
+   "Equal protection of laws is a positive concept requiring the State to provide equal treatment to persons similarly situated.",
+   "‘Procedure Established by Law’ means that a law is considered legal if it has been enacted by the appropriate authority and followed correctly.",
+   "‘Due Process of Law ’ grants the judiciary wider powers to scrutinize the fairness and reasonableness of laws.",
+   "It requires that laws depriving life or liberty must be fair, just, and reasonable."
+  ],
+  "14": [
+   "Article 350A directs every State and local authority to provide adequate facilities for instruction in the mother tongue at the primary stage to children belonging to linguistic minority groups; and the President may issue such directions to any State as he considers necessary or proper for securing the provision of such facilities.",
+   "However, Article 350A is part of Part XVII (Official Language), not Part IV.",
+   "Article 335 provides that the claims of the members of the Scheduled Castes and the Scheduled Tribes shall be taken into consideration, consistently with the maintenance of efficiency of administration, in making appointments to services and posts in connection with the affairs of the Union or a State.",
+   "It is located in Part XVI (Special Provisions Relating to Certain Classes), not Part IV."
+  ],
+  "16": [
+   "It held that ‘the Indian Constitution is founded on the bedrock of the balance between the Fundamental Rights and the Directive Principles.",
+   "The Supreme Court held that the harmony and balance between Fundamental Rights (Part III) and Directive Principles (Part IV) is an essential feature of the Constitution's basic structure.",
+   "Since Article 13 prohibits the State from making any law that takes away or abridges the Fundamental Rights, the Court ruled that Parliament cannot amend Fundamental Rights."
+  ],
+  "17": [
+   "The Supreme Court of India has held that in determining the constitutional validity of any statute, if a court finds that the law in question seeks to give effect to a Fundamental Duty under Article 51A, it may consider such a law to be \"reasonable\" in relation to Article 14 or Article 19, thereby upholding its constitutional validity (AIIMS Students' Union v. AIIMS, 2002).",
+   "They are non-justiciable, meaning they cannot be enforced by the judiciary. Unlike Fundamental Rights or DPSPs, they do not impose restrictions on the executive or legislature."
+  ],
+  "22": [
+   "The Swaran Singh Committee suggested the incorporation of eight Fundamental Duties in the Constitution.",
+   "However, the 42nd Constitutional Amendment Act (1976) included ten Fundamental Duties.",
+   "The Committee recommended that the duty to pay taxes should also be a Fundamental Duty of the citizens.",
+   "However, this specific recommendation was not accepted by the ruling government and was therefore not included in the final list of Fundamental Duties sent in the 42nd Constitutional Amendment Act to the Parliament.",
+   "The Committee recommended that the Parliament should be empowered to provide for the imposition of such penalty or punishment as may be considered appropriate for any non-compliance with or refusal to observe any of the duties.",
+   "Both of these punitive recommendations were rejected by the government and not incorporated into the Constitution."
+  ],
+  "24": [
+   "The Munshi-Iyengar formula pertained to the official language of India, not the Uniform Civil Code.",
+   "Goa does have a common civil code — the Portuguese Civil Code of 1867 — which continued to apply even after Goa's liberation in 1961.",
+   "It is a colonial-era law inherited from Portuguese rule.",
+   "The first state in independent India to actually pass and enact a UCC through its own legislature is Uttarakhand, with the Uttarakhand Uniform Civil Code Act, 2024."
+  ],
+  "26": [
+   "Article 34 mentions \"martial law is in force in any area within the territory of India\", the Constitution leaves its meaning, scope, and conditions undefined.",
+   "Under Article 35(a)(i) of the Constitution, Parliament shall have—and the Legislature of a State shall not have—the power to make laws with respect to any matters under Article 34."
+  ],
+  "29": [
+   "Article 352(3) provides that \"The President shall not issue a Proclamation under clause (1) or a Proclamation varying such Proclamation unless the decision of the Union Cabinet (that is to say, the Council consisting of the Prime Minister and other Ministers of Cabinet rank appointed under article 75) that such a Proclamation may be issued has been communicated to him in writing.\" The advice of the Prime Minister alone is therefore not enough.",
+   "This clause was inserted by the Constitution (Forty-fourth Amendment) Act, 1978.",
+   "Article 352(9) provides that \"The power conferred on the President by this article shall include the power to issue different Proclamations on different grounds, being war or external aggression or armed rebellion or imminent danger of war or external aggression or armed rebellion, whether or not there is a Proclamation already issued by the President under clause (1) and such Proclamation is in operation.\" So an existing Proclamation need not be revoked before a new one is issued on a different ground."
+  ],
+  "30": [
+   "The 24th Constitutional Amendment Act, 1971 amended Article 368 of the Indian Constitution to make it obligatory for the President to give assent to a Constitutional Amendment Bill duly passed by Parliament in accordance with the prescribed procedure.",
+   "The amendment substituted the existing wording of Article 368(2) to provide that a Constitutional Amendment Bill, after being passed by Parliament in accordance with the prescribed procedure, shall be presented to the President, who shall give his assent.",
+   "Article 74(1): Explicitly made the President constitutionally bound to \"act in accordance with\" the aid and advice of the Council of Ministers headed by the Prime Minister."
+  ],
+  "33": [
+   "Fundamental Rights, enshrined in Part III of the Constitution, are enforceable by the judiciary through writ petitions under Article 32 (Supreme Court) or Article 226 (High Courts).",
+   "Thus, one can directly approach the High Court or the Supreme Court of India."
+  ],
+  "34": [
+   "Under Article 360(2) of the Constitution of India, once a proclamation of Financial Emergency is approved by both Houses of Parliament, it continues indefinitely until it is revoked by the President.",
+   "There is no role of the House of the People in revocation.",
+   "The President shall revoke a Proclamation issued under Article 352(1) or a Proclamation varying such Proclamation if the House of the People passes a resolution disapproving, or, as the case may be, disapproving the continuance in force of, such Proclamation."
+  ],
+  "35": [
+   "With reference to the Constitution of India, it can be said that the Rights are correlative with Duties.",
+   "There can be no right without a corresponding duty or a duty without a corresponding right."
+  ],
+  "37": [
+   "Constitutional Amendment: They were incorporated into Part IVA of the Constitution (under a single Article 51A) by the 42nd Constitutional Amendment Act, 1976.",
+   "Prime Ministerial Tenure: This amendment was enacted during the period of the Internal Emergency (1975–1977), while Indira Gandhi was serving as the Prime Minister of India."
+  ],
+  "41": [
+   "Article 14 of the Constitution of India guarantees equality before the law and equal protection of the laws to all persons within the territory of India.",
+   "This means that both citizens and foreigners are entitled to the protection of Article 14 and it does not apply to Indian citizens living abroad and citizens born in India but living abroad."
+  ],
+  "45": [
+   "Under Article 31C of the Constitution, a law made by a State Legislature that gives effect to the Directive Principles contained in Part IV, and which is inconsistent with the rights conferred by Article 14 or Article 19, shall be reserved for the consideration of the President and shall receive the President's assent.",
+   "There is no constitutional provision or requirement mandating that a law enacted by a State Legislature implementing DPSPs must be approved or ratified by both Houses of the Indian Parliament."
+  ],
+  "46": [
+   "Provided that if and so often as a resolution approving the continuance in force of such a Proclamation is passed by both Houses of Parliament, the Proclamation shall, unless revoked, continue in force for a further period of six months from the date on which it would otherwise have ceased to operate, but no such Proclamation shall in any case remain in force for more than three years.",
+   "Beyond one year, continuation of President's Rule requires two conditions to be satisfied: 1. A National Emergency (under Article 352) is in operation in the whole of India, or in the whole or any part of that State; and 2. The Election Commission of India certifies that the continuation of President's Rule is necessary on account of difficulties in holding general elections to the Legislative Assembly of the State.",
+   "There is no requirement of written recommendation of the Governor of the State."
+  ],
+  "48": [
+   "The Constitution (Seventy-Seventh Amendment), Act 1995 inserted Article 16(4A), enabling the State to provide reservation in promotions for Scheduled Castes and Scheduled Tribes in public employment where they were not adequately represented.",
+   "Further under the 85th Constitutional amendment Act, Article 16(4A) was amended again and consequential seniority was added.",
+   "The Constitution (Eighty First Amendment) Act, 2000 amended Article 16. It inserted Article 16(4B), allowing the State to treat unfilled reserved vacancies (backlog vacancies) as a separate class that could be carried forward to subsequent years without counting them towards the 50% reservation ceiling for that particular year.",
+   "The Constitution (One Hundred and Third Amendment) Act, 2019 inserted Article 16(6) to provide reservation for Economically Weaker Sections (EWS) in public employment.",
+   "The Constitution (First Amendment) Act, 1951 made no changes in any of the provisions of Article 16. It inserted Article 15(4) into the Constitution.",
+   "The Constitution (Ninety-Third Amendment) Act, 2005 did not amend Article 16. It inserted Article 15(5)."
+  ],
+  "49": [
+   "The 42nd Constitutional Amendment Act, 1976 inserted clauses (3) and (4) to provide for the creation of an All-India Judicial Service (AIJS).",
+   "The 42nd Constitutional Amendment Act, 1976 inserted Part XIV-A, comprising Articles 323A and 323B, dealing with tribunals.",
+   "The 26th Constitutional Amendment Act, 1971, abolished the privy purses and the special privileges granted to the rulers of former princely states.",
+   "The word 'Cabinet' was not inserted into the Constitution by the 42nd Constitutional Amendment Act. ● It was inserted through the 44th Constitutional Amendment Act, 1978, which amended Article 352."
+  ],
+  "50": [
+   "Article 38(1) explicitly states: \"The State shall strive to promote the welfare of the people by securing and protecting as effectively as it may a social order in which justice, social, economic and political, shall inform all the institutions of the national life.\"",
+   "This concept of three-fold justice aligns perfectly with the ideals outlined in the Preamble of the Indian Constitution."
+  ]
+ }
+}
