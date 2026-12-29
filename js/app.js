@@ -32,7 +32,7 @@
     acct.hidden = !Cloud.on; acct.dataset.state = Cloud.state; acct.title = Cloud.words();
     acct.innerHTML = Cloud.user ? `<i aria-hidden="true"></i>${{ saved: 'Saved', saving: 'Saving', offline: 'Offline', error: 'Not saved' }[Cloud.state] || 'Account'}` : 'Sign in';
   };
-  document.addEventListener('cloud', () => { drawFoot(); if (Cloud.state === 'again') UPSC.go(); });
+  document.addEventListener('cloud', () => { drawFoot(); });
   /* Answers arrived from another device: redraw, unless she is in the middle of something */
   document.addEventListener('joined', () => {
     const busy = document.activeElement && document.activeElement.matches('textarea,input,select') || page.querySelector('.q.won,.q.missed,.page-revise');

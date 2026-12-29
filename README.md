@@ -41,16 +41,13 @@ Subjects, dates, syllabus and reading lists come from the study plan PDF in `pdf
 
 ## Online saving
 
-Until this is set up, progress stays in the browser it was made in. It uses a free Firebase project, and no payment card is needed.
+She types her name and her notebook opens. There is no password or email. Progress is kept in a Google Sheet that you own. Until this is set up, it stays in the browser it was made in.
 
-1. Open https://console.firebase.google.com and add a project. Google Analytics is not needed.
-2. **Authentication**: turn on the **Email/Password** sign-in method. Then, in the **Users** tab, add the student's email and a password.
-3. **Authentication, Settings, User actions**: switch off account creation, so nobody else can sign up.
-4. **Firestore**: create a database in **production mode**, in a location near you (`asia-south1` is Mumbai). In its **Rules** tab, replace everything with the contents of `cloud/firestore.rules` and publish.
-5. **Project settings, General, Your apps**: add a web app. Copy `apiKey` and `projectId` into `js/config.js`.
+1. Make a new sheet at https://sheets.new and give it any name.
+2. Open **Extensions > Apps Script**. Delete what is there, paste in all of `cloud/Code.gs`, and save.
+3. Click **Deploy > New deployment**. Next to "Select type", choose **Web app**. Set "Execute as" to **Me** and "Who has access" to **Anyone**. Click **Deploy** and allow access when asked.
+4. Copy the web app address, which ends in `/exec`, into `js/config.js`. Opened in a browser, it should say "The notebook is switched on."
 
-The two values in `js/config.js` are safe to publish. They only name the project. The rules let each person read and change only their own progress, and let nobody delete it.
+Every save first reads the online copy and joins it with the browser's copy, so two devices never overwrite each other. The first save of each day also puts the previous copy on the "Daily copies" tab. The website never deletes anything from the sheet.
 
-Every save first reads the online copy and joins it with the browser's copy, so two devices never overwrite each other. A copy of the previous day's progress is kept in `users/<id>/backups`.
-
-The tests themselves are part of the website, so signing in protects progress and notes but does not hide the scores or questions.
+There is no password, so anyone who has the website link and knows the name can open that notebook and change it. The address in `js/config.js` is public too. It can only read and save notebooks, not open the rest of your Google account.

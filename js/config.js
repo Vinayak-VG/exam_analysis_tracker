@@ -1,6 +1,5 @@
-/* Online saving. Paste the two values from the Firebase console here (see README, "Online saving").
-   They only say which project to talk to. The security rules decide who can read what, so they are safe to publish. */
+/* Online saving. Paste the web app address of the Google Sheet script here (see README, "Online saving").
+   It ends in /exec. Leave it empty to keep progress in the browser only. */
 UPSC.cloud = {
-  apiKey: '',
-  projectId: ''
+  url: ''
 };
