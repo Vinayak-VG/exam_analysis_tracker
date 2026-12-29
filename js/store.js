@@ -1,26 +1,50 @@
 /* Everything she adds: reasons, notes, revision progress and every quiz answer.
-   Kept in this browser, and online too once she signs in (js/cloud.js).
+   Saved in this browser after every change and loaded by itself when the page opens.
    Each entry carries the time it was made, so two copies can always be joined without losing either. */
 const Store = {
-  KEY: 'upsc.v2', key: 'upsc.v2', ok: true,
+  KEY: 'upsc.v2', COPY: 'upsc.v2.copy', ok: true, savedAt: 0,
   blank: () => ({ v: 2, why: {}, notes: {}, grow: {}, days: {}, goal: null }),
-  data: null,
+  data: null, seen: null,
 
   /* ---- reading and writing ---- */
-  read(key) { try { return JSON.parse(localStorage.getItem(key)); } catch (e) { return null; } },
-  load(key = this.KEY) {
-    this.key = key;
-    this.data = this.merge(this.blank(), this.read(key));
-    if (key === this.KEY) { // progress from the first version of the site, which is left where it was
-      const old = this.read('upsc.v1');
-      if (old && !this.read('upsc.v1.moved')) { this.data = this.merge(this.data, this.upgrade(old)); if (this.write()) localStorage.setItem('upsc.v1.moved', '1'); }
-    }
+  get(key) { try { return localStorage.getItem(key); } catch (e) { return null; } },
+  parse(text) { try { const d = JSON.parse(text); return d && d.v === 2 && this.merge(this.blank(), d); } catch (e) { return null; } },
+  load() {
+    this.seen = this.get(this.KEY);
+    const main = this.parse(this.seen);
+    /* Unreadable? Put it aside, never throw it away, and carry on from the second copy */
+    if (this.seen && !main) try { localStorage.setItem('upsc.v2.damaged', this.seen); } catch (e) {}
+    this.data = this.merge(main || this.blank(), this.parse(this.get(this.COPY)));
+    const first = this.get('upsc.v1'); // progress from the first version of the site, which is left where it was
+    if (first && !this.get('upsc.v1.moved')) try { this.data = this.merge(this.data, this.upgrade(JSON.parse(first))); if (this.write()) localStorage.setItem('upsc.v1.moved', '1'); } catch (e) {}
+  },
+  /* Another tab may have saved since: join with what is there, never replace it */
+  join() {
+    const now = this.get(this.KEY);
+    if (now === this.seen) return false;
+    this.seen = now;
+    const other = this.parse(now);
+    if (!other) return false;
+    const before = this.text(this.data);
+    this.data = this.merge(this.data, other);
+    return this.text(this.data) !== before;
   },
   write() {
-    try { localStorage.setItem(this.key, JSON.stringify(this.data)); this.ok = true; } catch (e) { this.ok = false; }
+    this.join();
+    const text = JSON.stringify(this.data), put = () => localStorage.setItem(this.KEY, text);
+    try { try { put(); } catch (e) { localStorage.removeItem(this.COPY); put(); } this.seen = text; this.ok = true; this.savedAt = Date.now(); } catch (e) { this.ok = false; }
+    if (this.ok) try { localStorage.setItem(this.COPY, text); } catch (e) {}
     return this.ok;
   },
   save() { this.write(); document.dispatchEvent(new CustomEvent('store')); },
+  /* Typing is saved a moment after each pause, and at once if the page is closed */
+  later: null, timer: null,
+  soon(fn) { this.later = fn; clearTimeout(this.timer); this.timer = setTimeout(() => this.flush(), 300); },
+  flush() { const fn = this.later; this.later = null; clearTimeout(this.timer); if (fn) fn(); },
+  words() {
+    if (!this.ok) return 'This browser is not letting the site save, so progress won’t be kept. Private windows and full storage can cause this.';
+    return this.savedAt ? 'Saved in this browser at ' + new Date(this.savedAt).toLocaleTimeString('en-IN', { hour: 'numeric', minute: '2-digit' }) + '.' : 'Progress is saved in this browser by itself.';
+  },
   upgrade(d) {
     const out = this.blank(), stamp = o => Object.fromEntries(Object.entries(o || {}).map(([k, v]) => [k, [v, 1]]));
     out.why = stamp(d.why); out.notes = stamp(d.notes);
@@ -116,3 +140,13 @@ const Store = {
   }
 };
 Store.load();
+/* Saved in another tab, or back on this page after a while: pick up the latest */
+{
+  const fresh = () => { if (Store.join()) document.dispatchEvent(new CustomEvent('joined')); };
+  window.addEventListener('storage', e => { if (e.key === Store.KEY) fresh(); });
+  window.addEventListener('pageshow', fresh);
+  window.addEventListener('pagehide', () => Store.flush());
+  document.addEventListener('visibilitychange', () => { if (document.hidden) Store.flush(); else fresh(); });
+  /* Ask the browser, once there is something to keep, not to clear it when the disk fills up */
+  document.addEventListener('store', () => { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); }, { once: true });
+}

@@ -39,15 +39,10 @@ A right answer is 10 points, or 15 from the third in a row. Finishing the set ad
 
 Subjects, dates, syllabus and reading lists come from the study plan PDF in `pdfs/`. The importer reads it into `data/plan.js`.
 
-## Online saving
+## Where progress is kept
 
-She types her name and her notebook opens. There is no password or email. Progress is kept in a Google Sheet that you own. Until this is set up, it stays in the browser it was made in.
+Answers, streak, points, notes and reasons are saved in the browser after every change, and load by themselves the next time the site is opened there. There is nothing to sign in to.
 
-1. Make a new sheet at https://sheets.new and give it any name.
-2. Open **Extensions > Apps Script**. Delete what is there, paste in all of `cloud/Code.gs`, and save.
-3. Click **Deploy > New deployment**. Next to "Select type", choose **Web app**. Set "Execute as" to **Me** and "Who has access" to **Anyone**. Click **Deploy** and allow access when asked.
-4. Copy the web app address, which ends in `/exec`, into `js/config.js`. Opened in a browser, it should say "The notebook is switched on."
+Each browser on each computer keeps its own progress, and so do the live website and a double-clicked `index.html`. To carry progress over, use "Save a backup" at the bottom of the page and "Load a backup" on the other computer. Loading adds to what is there and never replaces it.
 
-Every save first reads the online copy and joins it with the browser's copy, so two devices never overwrite each other. The first save of each day also puts the previous copy on the "Daily copies" tab. The website never deletes anything from the sheet.
-
-There is no password, so anyone who has the website link and knows the name can open that notebook and change it. The address in `js/config.js` is public too. It can only read and save notebooks, not open the rest of your Google account.
+Clearing the browser's site data deletes the progress, and private windows do not keep it, so save a backup now and then.

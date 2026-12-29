@@ -92,8 +92,8 @@ const Question = {
       if (a) { el.dataset.mode = a.dataset.act; chosen = null; el.classList.remove('won', 'missed'); draw(); }
       if (w) { Store.setWhy(q.id, w.dataset.why); el.querySelectorAll('[data-why]').forEach(b => b.setAttribute('aria-pressed', Store.why(q.id) === b.dataset.why)); }
     });
-    el.addEventListener('input', e => { if (e.target.matches('textarea')) grow(e.target); });
-    el.addEventListener('change', e => { if (e.target.matches('textarea')) Store.setNote(q.id, e.target.value); });
+    el.addEventListener('input', e => { if (e.target.matches('textarea')) { grow(e.target); Store.soon(() => Store.setNote(q.id, e.target.value)); } });
+    el.addEventListener('change', e => { if (e.target.matches('textarea')) Store.flush(); });
     el.pick = pick;
     el.dataset.mode = mode; draw();
     return el;
