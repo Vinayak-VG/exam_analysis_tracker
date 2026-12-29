@@ -16,8 +16,10 @@ UPSC.panel('next', {
   title: 'What to work on next', size: 'wide',
   render(el, { tests }) {
     const qs = tests.flatMap(t => t.questions), tips = [];
+    /* The test that asked most about a topic has its chapters in the study plan */
+    const reading = topic => { const t = [...tests].sort((a, b) => b.questions.filter(q => q.topic === topic).length - a.questions.filter(q => q.topic === topic).length)[0]; return t.plan && t.plan.reading.length ? `Reread it: the chapters are listed under ${UPSC.name(t)}.` : 'Reread this before the next test.'; };
     const topics = shareRows(qs, q => q.topic).filter(r => r.c.n >= 5 && r.share < .5).slice(0, 2);
-    topics.forEach(r => tips.push({ h: r.name, p: `${r.c.right} right out of ${r.c.n}. Reread this chapter before the next test.`, a: 'See the mistakes', u: U.link('mistakes', { topic: r.name }) }));
+    topics.forEach(r => tips.push({ h: r.name, p: `${r.c.right} right out of ${r.c.n}. ${reading(r.name)}`, a: 'See the mistakes', u: U.link('mistakes', { topic: r.name }) }));
     const kinds = shareRows(qs, q => q.kind).filter(r => r.c.n >= 8), k = kinds[0], top = kinds[kinds.length - 1];
     if (k && top.share - k.share > .15) tips.push({ h: `“${k.name}” questions`, p: `${U.pct(k.share)} right, against ${U.pct(top.share)} on ${top.name.toLowerCase()}s. ${/How many/.test(k.name) ? 'You need to be sure of every statement here, so mark each one true or false before looking at the options.' : 'Slow down on this format.'}`, a: 'Practise this format', u: U.link('revise', { kind: k.name }) });
     const skip = qs.filter(q => q.status === 'skipped' && U.easyMiss(q));

@@ -29,8 +29,8 @@ const Question = {
   stem(q) {
     return `<div class="stem">${this.parts(q.stem.filter(p => typeof p !== 'string' || !/^(Code:?|A B C D|Code: A B C D)$/.test(p.trim())))}</div>`;
   },
-  meta(q) {
-    return `<div class="q-meta"><a href="${U.link('test/' + q.test.id, { tab: 'questions', q: q.id })}">${U.esc(UPSC.name(q.test))}, Q${q.n}</a><a href="${U.link('mistakes', { topic: q.topic })}">${U.esc(q.topic)}</a><span>${Math.round(q.rightPct)}% of test takers got it right</span></div>`;
+  meta(q, mode) {
+    return `<div class="q-meta"><a href="${U.link('test/' + q.test.id, { tab: 'questions', q: q.id })}">${U.esc(UPSC.name(q.test))}, Q${q.n}</a><a href="${U.link('mistakes', { topic: q.topic })}">${U.esc(q.topic)}</a><span>${Math.round(q.rightPct)}% of test takers got it right</span>${mode === 'retry' && q.status !== 'right' ? `<span class="was ${q.status}">${q.status === 'skipped' ? 'You skipped this' : 'You got this wrong'}</span>` : ''}</div>`;
   },
   explain(q, open) {
     return `<details class="explain"${open ? ' open' : ''}><summary>Full explanation</summary>${q.figure ? `<img loading="lazy" src="${q.figure.src}" alt="${U.esc(q.figure.alt)}">` : ''}${this.parts(q.exp)}<p class="cite">Word for word from the ${U.esc(UPSC.name(q.test))} question booklet, page ${q.page}.</p></details>`;
@@ -63,7 +63,7 @@ const Question = {
       <label class="note"><span class="sr">Your note</span><textarea rows="1" placeholder="Add a note or memory trick">${U.esc(note)}</textarea></label>`;
   },
 
-  card(q, mode = 'read', { onAnswer = null, allowBack = true } = {}) {
+  card(q, mode = 'read', { onAnswer = null, allowBack = true, game = '' } = {}) {
     const el = document.createElement('article');
     el.className = 'card q'; el.id = q.id; el.dataset.status = q.status;
     const miss = q.status !== 'right';
@@ -76,13 +76,13 @@ const Question = {
       else if (m === 'retry' && !chosen) body = this.options(q, null, true) + (allowBack ? `<div class="q-actions"><button type="button" class="link" data-act="read">Show me the answer</button></div>` : '');
       else if (m === 'retry') body = this.options(q, chosen) + this.verdict(q, chosen, result) + this.takeaway(q) + this.extras(q) + this.explain(q) + (allowBack ? `<div class="q-actions"><button type="button" class="link" data-act="read">Close</button></div>` : '');
       else body = `<p class="state ${q.status}"><span class="mark" aria-hidden="true">${STATUS[q.status].mark}</span>${q.status === 'skipped' ? 'You left this blank' : q.status === 'wrong' ? 'You got this wrong' + (q.picked ? '' : ' (your option isn’t recorded in the booklet)') : 'You got this right'}</p>` + this.options(q, q.picked) + this.takeaway(q) + (miss ? this.extras(q) : '') + this.explain(q);
-      el.innerHTML = this.meta(q) + this.stem(q) + body;
+      el.innerHTML = this.meta(q, m) + this.stem(q) + body;
       el.querySelectorAll('textarea').forEach(grow);
     };
     const grow = t => { t.style.height = 'auto'; if (t.scrollHeight) t.style.height = t.scrollHeight + 2 + 'px'; };
     const pick = k => {
       if (el.dataset.mode !== 'retry' || chosen || !q.opts[k]) return;
-      chosen = k; result = Store.answer(q.id, k === q.right); draw();
+      chosen = k; result = Store.answer(q.id, k, k === q.right, game); draw();
       el.classList.add(k === q.right ? 'won' : 'missed');
       if (onAnswer) onAnswer(k === q.right, result);
     };
@@ -102,8 +102,8 @@ const Question = {
   verdict(q, chosen, r) {
     const days = r.due ? Math.round((new Date(r.due) - new Date(Store.today())) / 864e5) : 0;
     const back = days === 1 ? 'tomorrow' : 'in ' + days + ' days';
-    if (chosen !== q.right) return `<p class="verdict missed">${chosen === q.picked ? 'Same option as in the test. This is the one to remember.' : 'Not this one.'} It comes back ${back}.</p>`;
-    if (!r.counts) return `<p class="verdict won">Right. ${r.stage === 3 ? 'This one is already in bloom.' : `Extra practice, so it still comes back ${back}.`}</p>`;
-    return `<p class="verdict won">${Garden.plant(r.stage)}<span>${r.stage === 3 ? 'Right, and in full bloom. This mistake is behind you.' : `Right. ${Store.STAGES[r.before]} → ${Store.STAGES[r.stage].toLowerCase()}. It comes back ${back}.`}</span></p>`;
+    if (chosen !== q.right) return `<p class="verdict missed">${chosen === q.picked ? 'Same option as in the test. This is the one to remember.' : 'Not this one.'} Ready to replay ${back}.</p>`;
+    if (!r.counts) return `<p class="verdict won">Right. ${r.stage === 3 ? 'This one is already in bloom.' : `Extra practice. It counts again ${back}.`}</p>`;
+    return `<p class="verdict won">${Garden.plant(r.stage)}<span>${r.stage === 3 ? 'Right, and in full bloom. This mistake is behind you.' : `Right. ${Store.STAGES[r.before]} → ${Store.STAGES[r.stage].toLowerCase()}. Ready for its next step ${back}.`}</span></p>`;
   }
 };

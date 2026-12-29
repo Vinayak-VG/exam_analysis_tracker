@@ -22,9 +22,11 @@ sys.dont_write_bytecode = True
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'tools'))
 from parse_test import LEVELS, parse_booklet, parse_scorecard  # noqa: E402
+from read_plan import write_plan  # noqa: E402
 
 CACHE = ROOT / '.cache'
 PDFS = ROOT / 'pdfs'
+PLAN = []
 TOOL = CACHE / 'extract'
 
 
@@ -54,6 +56,8 @@ def find_pdfs():
         print(f'  moved {pdf.name} into pdfs/')
     tests = {}
     for pdf in sorted(PDFS.glob('*.pdf')):
+        if 'Study Plan' in pdf.name:
+            continue
         m = re.search(r'Level\s*(\d+).*?Test\s*(\d+)', pdf.stem)
         if not m:
             print(f'  skipping {pdf.name}: no "Level N ... Test N" in the name')
@@ -173,8 +177,11 @@ def build(level, num, pdfs):
                 at = book.page(text, first)
                 if not at or at > last:
                     problems.append(f'question {n}: "{text[:60]}" is not word for word in the booklet')
+        subject = next((s for s, ns in note.get('subjects', {}).items() if n in ns), None)
         d = {'n': n, 'status': r['status'], 'level': q['level'], 'topic': topic.get(n, 'Untagged'), 'kind': kind_of(q), 'stem': [
             {'table': p['table']} if isinstance(p, dict) else p for p in q['stem']], 'opts': q['opts'], 'right': q['right'], 'rightPct': q['right_pct']}
+        if subject:  # only needed for revision tests, which mix subjects
+            d['subject'] = subject
         if n not in topic:
             untagged.append(n)
         if r['status'] == 'wrong':
@@ -212,13 +219,27 @@ def build(level, num, pdfs):
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text('UPSC.add(' + json.dumps(test, ensure_ascii=False, separators=(',', ':')) + ');\n')
     print(f'  {name}: {score}/{total}, {count["right"]} right, {count["wrong"]} wrong, {count["skipped"]} skipped, all checks passed')
+    planned = next((p for p in PLAN if p['num'] == num and level == 1), {})
+    unsorted = [d['n'] for d in out if 'subject' not in d] if 'Revision' in planned.get('subject', '') else []
+    if unsorted:
+        print(f'    revision test: give each question a subject in {f.relative_to(ROOT)}, still missing for {unsorted}')
     if untagged or untaken or unsourced:
         print(f'    still to annotate in {f.relative_to(ROOT)}: topics for {untagged or "none"}, takeaways for {untaken or "none"}, sources for {unsourced or "none"}')
 
 
+def study_plan():
+    pdfs = sorted(PDFS.glob('*Study Plan*.pdf'), key=lambda p: p.stat().st_mtime)
+    if pdfs:
+        plan = write_plan(raw('booklet', pdfs[-1]), ROOT / 'data' / 'plan.js')
+        PLAN.extend(plan)
+        print(f'  study plan: {len(plan)} tests, {plan[0]["date"]} to {plan[-1]["date"]}')
+
+
 def main():
     want = {int(a) for a in sys.argv[1:]}
-    for (level, num), pdfs in sorted(find_pdfs().items()):
+    tests = find_pdfs()
+    study_plan()
+    for (level, num), pdfs in sorted(tests.items()):
         if want and num not in want:
             continue
         if len(pdfs) < 2:

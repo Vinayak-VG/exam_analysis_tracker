@@ -31,4 +31,26 @@ Each card on Home, Insights and the test pages is a separate panel. `js/layout.j
 | `js/`, `css/` | The website |
 | `tools/` | The PDF importer (needs macOS) |
 
-Notes, reasons and revision progress are saved in the browser, not in these files. They do not move between phone and laptop on their own. Use "Save a backup" and "Load a backup" at the bottom of the page.
+## The daily game
+
+"Daily 20" picks 20 questions that were wrong or skipped. Most come from the newest tests, up to 5 places go to subjects that recent tests did not cover, and topics take turns. The rules are at the top of `js/game.js`.
+
+A right answer is 10 points, or 15 from the third in a row. Finishing the set adds a day to the streak. Seven days in a row earn a spare day, which is used by itself if a day is missed.
+
+Subjects, dates, syllabus and reading lists come from the study plan PDF in `pdfs/`. The importer reads it into `data/plan.js`.
+
+## Online saving
+
+Until this is set up, progress stays in the browser it was made in. It uses a free Firebase project, and no payment card is needed.
+
+1. Open https://console.firebase.google.com and add a project. Google Analytics is not needed.
+2. **Authentication**: turn on the **Email/Password** sign-in method. Then, in the **Users** tab, add the student's email and a password.
+3. **Authentication, Settings, User actions**: switch off account creation, so nobody else can sign up.
+4. **Firestore**: create a database in **production mode**, in a location near you (`asia-south1` is Mumbai). In its **Rules** tab, replace everything with the contents of `cloud/firestore.rules` and publish.
+5. **Project settings, General, Your apps**: add a web app. Copy `apiKey` and `projectId` into `js/config.js`.
+
+The two values in `js/config.js` are safe to publish. They only name the project. The rules let each person read and change only their own progress, and let nobody delete it.
+
+Every save first reads the online copy and joins it with the browser's copy, so two devices never overwrite each other. A copy of the previous day's progress is kept in `users/<id>/backups`.
+
+The tests themselves are part of the website, so signing in protects progress and notes but does not hide the scores or questions.

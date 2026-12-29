@@ -1,6 +1,6 @@
 /* Loads the tests, then shows the page named in the address. */
 (async () => {
-  const page = document.getElementById('page'), nav = document.getElementById('nav'), foot = document.getElementById('foot'), tip = document.getElementById('tip');
+  const page = document.getElementById('page'), nav = document.getElementById('nav'), foot = document.getElementById('foot'), tip = document.getElementById('tip'), acct = document.getElementById('acct');
   const failed = [];
   await Promise.all(UPSC.manifest.map(f => new Promise(done => {
     const s = document.createElement('script'); s.src = 'data/tests/' + f; s.onload = done; s.onerror = () => { failed.push(f); done(); }; document.head.append(s);
@@ -11,8 +11,11 @@
     if (typeof leave === 'function') leave();
     leave = null; tip.hidden = true;
     const [path, query] = location.hash.replace(/^#\/?/, '').split('?');
-    const [name, id] = path.split('/'), def = UPSC.pages[name] || UPSC.pages.home;
-    nav.innerHTML = Object.values(UPSC.pages).filter(p => p.nav).map(p => `<a href="#/${p.id === 'home' ? '' : p.id}"${p.id === def.id || p.id === def.parent ? ' aria-current="page"' : ''}>${p.nav}</a>`).join('');
+    const [name, id] = path.split('/'), asked = UPSC.pages[name] || UPSC.pages.home;
+    /* With online saving set up, signing in comes first */
+    const def = Cloud.on && !Cloud.user && !sessionStorage.getItem('upsc.skip') ? UPSC.pages.login : asked;
+    document.body.classList.toggle('plain', def.id === 'login' && !Cloud.user);
+    nav.innerHTML = UPSC.layout.nav.map(id => UPSC.pages[id]).map(p => `<a href="#/${p.id === 'home' ? '' : p.id}"${p.id === def.id || p.id === def.parent ? ' aria-current="page"' : ''}>${p.nav}</a>`).join('');
     const el = document.createElement('div'); el.className = 'page page-' + def.id;
     page.replaceChildren(el); window.scrollTo(0, 0);
     if (!UPSC.tests.length) { el.innerHTML = '<div class="card empty"><h1>No tests yet</h1><p>Put a scorecard PDF and its question booklet in the project folder, then run python3 tools/add_test.py.</p></div>'; return; }
@@ -23,16 +26,25 @@
 
   const dark = () => (document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')) === 'dark';
   const drawFoot = msg => {
-    foot.innerHTML = `<p>${msg || (Store.ok ? 'Your notes, reasons and revision progress are saved in this browser only.' : 'This browser is blocking storage, so notes and revision progress won’t be kept.')}${failed.length ? ` Could not load ${U.esc(failed.join(', '))}.` : ''}</p>
+    const full = !Store.ok && !Cloud.user ? 'This browser is blocking storage, so progress won’t be kept.' : Cloud.words();
+    foot.innerHTML = `<p>${U.esc(msg || full)}${failed.length ? ` Could not load ${U.esc(failed.join(', '))}.` : ''}</p>
       <div><button type="button" class="link" data-do="theme">${dark() ? 'Light mode' : 'Dark mode'}</button><button type="button" class="link" data-do="export">Save a backup</button><button type="button" class="link" data-do="import">Load a backup</button></div>`;
+    acct.hidden = !Cloud.on; acct.dataset.state = Cloud.state; acct.title = Cloud.words();
+    acct.innerHTML = Cloud.user ? `<i aria-hidden="true"></i>${{ saved: 'Saved', saving: 'Saving', offline: 'Offline', error: 'Not saved' }[Cloud.state] || 'Account'}` : 'Sign in';
   };
+  document.addEventListener('cloud', () => { drawFoot(); if (Cloud.state === 'again') UPSC.go(); });
+  /* Answers arrived from another device: redraw, unless she is in the middle of something */
+  document.addEventListener('joined', () => {
+    const busy = document.activeElement && document.activeElement.matches('textarea,input,select') || page.querySelector('.q.won,.q.missed,.page-revise');
+    if (!busy) { const y = scrollY; UPSC.go(); window.scrollTo(0, y); }
+  });
   foot.onclick = e => {
     const a = e.target.dataset.do;
-    if (a === 'theme') { document.documentElement.dataset.theme = Store.data.theme = dark() ? 'light' : 'dark'; Store.save(); drawFoot(); }
+    if (a === 'theme') { const t = document.documentElement.dataset.theme = dark() ? 'light' : 'dark'; try { localStorage.setItem('upsc.theme', t); } catch (e) {} drawFoot(); }
     if (a === 'export') Store.export();
     if (a === 'import') {
       const f = document.createElement('input'); f.type = 'file'; f.accept = '.json';
-      f.onchange = async () => { if (!f.files[0]) return; if (Object.keys({ ...Store.data.grow, ...Store.data.notes, ...Store.data.why }).length && !confirm('Replace the notes and progress in this browser with the backup?')) return; try { await Store.import(f.files[0]); drawFoot('Backup loaded.'); UPSC.go(); } catch (err) { drawFoot('That file isn’t a backup from this notebook. Nothing was changed.'); } };
+      f.onchange = async () => { if (!f.files[0]) return; try { await Store.import(f.files[0]); UPSC.go(); drawFoot('Backup loaded and added to your progress.'); } catch (err) { drawFoot('That file isn’t a backup from this notebook. Nothing was changed.'); } };
       f.click();
     }
   };

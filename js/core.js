@@ -1,9 +1,12 @@
 /* Core: test data, shared helpers and the panel registry. */
 window.UPSC = {
-  tests: [], manifest: [], panels: {}, pages: {}, layout: {},
+  tests: [], manifest: [], plan: [], panels: {}, pages: {}, layout: {},
 
   add(t) {
-    t.questions.forEach(q => { q.id = t.id + '-' + q.n; q.test = t; });
+    /* The study plan gives each test its date and subject. A mixed test can name a subject per question. */
+    t.plan = t.level === 1 && this.plan.find(p => p.num === t.num);
+    if (t.plan) { t.date = t.plan.date; t.subject = t.plan.subject; }
+    t.questions.forEach(q => { q.id = t.id + '-' + q.n; q.test = t; q.subject = q.subject || t.subject; });
     this.tests.push(t);
     this.tests.sort((a, b) => a.level - b.level || a.num - b.num);
   },
@@ -15,6 +18,8 @@ window.UPSC = {
   question(id) { const t = this.test(id.slice(0, id.lastIndexOf('-'))); return t && t.questions.find(q => q.id === id); },
   all() { return this.tests.flatMap(t => t.questions); },
   mistakes() { return this.all().filter(q => q.status !== 'right'); },
+  /* Subjects in study plan order */
+  subjects() { const has = new Set(this.all().map(q => q.subject)); return [...new Set([...this.plan.map(p => p.subject), ...has])].filter(s => has.has(s)); },
   name(t) { return (this.tests.some(x => x.level !== this.tests[0].level) ? 'L' + t.level + ' ' : '') + 'Test ' + t.num; }
 };
 
@@ -28,6 +33,7 @@ const U = {
   list: a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1],
   el(html) { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; },
   group(items, key) { const m = new Map(); items.forEach(i => { const k = key(i); m.has(k) ? m.get(k).push(i) : m.set(k, [i]); }); return m; },
+  date: (d, o = { day: 'numeric', month: 'short' }) => new Date(d + 'T12:00').toLocaleDateString('en-IN', o),
   link: (page, params) => '#/' + page + (params ? '?' + new URLSearchParams(params) : ''),
 
   /* Marks: +2 right, one third of that lost for a wrong answer. */
